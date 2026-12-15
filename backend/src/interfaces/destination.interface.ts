@@ -1,4 +1,4 @@
-interface Destination {
+export default interface Destination {
   name: string;
   location: string;
   country: string;
