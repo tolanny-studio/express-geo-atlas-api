@@ -1,1 +1,28 @@
+
+# =========================
+# CLIENT (React + Vite)
+# =========================
+client/node_modules/
+client/dist/
+
+# =========================
+# BACKEND (Express + TypeScript)
+# =========================
 backend/node_modules/
+backend/dist/
+
+# Backend environment variables
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# =========================
+# General
+# =========================
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
